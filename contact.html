@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TechNova</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">TechNova</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you!</p>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Get In Touch</h2>
+
+    <p>Have a question or project idea? Send us a message.</p>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Your Full Name"
+            required
+        >
+
+        <br><br>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter Your Email"
+            required
+        >
+
+        <br><br>
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Enter Your Phone Number"
+        >
+
+        <br><br>
+
+        <input
+            type="text"
+            id="subject"
+            placeholder="Enter Subject"
+            required
+        >
+
+        <br><br>
+
+        <textarea
+            id="message"
+            placeholder="Write Your Message"
+            rows="6"
+            required
+        ></textarea>
+
+        <br><br>
+
+        <button type="submit" class="btn">
+            Submit Message
+        </button>
+
+    </form>
+
+    <p id="formStatus" role="status"></p>
+
+</section>
+
+<footer>
+    <p>© <span class="year">2026</span> TechNova. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
